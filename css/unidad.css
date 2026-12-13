@@ -131,7 +131,7 @@
     border: 1px solid var(--p400);
     background:
         linear-gradient(160deg, rgba(160, 54, 226, 0.45), rgba(61, 2, 98, 0.55)),
-        url("../resources/backgroundCity.jpg");
+        url("../resources/backgroundCity.webp");
     background-size: cover;
     background-position: center;
     box-shadow: 0 0 20px rgba(160, 54, 226, 0.5);
@@ -197,6 +197,16 @@
     gap: 16px 20px;
 }
 
+.video-lateral {
+    flex: 1;                    
+    min-height: 200px;
+    width: 100%;
+    object-fit: cover;           
+    border: 1px solid var(--p400);
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(160, 54, 226, 0.5);
+}
+
 @media (max-width: 800px) {
     .contenido-unidad {
         grid-template-columns: 1fr;
@@ -214,4 +224,9 @@
         grid-template-rows: none;
         grid-auto-flow: row;
     }
+
+    .video-lateral {
+    flex: none;
+    aspect-ratio: 16 / 9;
+}
 }

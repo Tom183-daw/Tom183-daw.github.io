@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link rel="stylesheet" href="css/estilos.css">
     <link rel="stylesheet" href="css/unidad.css">
+    <link rel="stylesheet" href="css/personaje.css">
 </head>
 
 <body>
@@ -27,14 +28,31 @@
                 <h1>Animaciones</h1>
                 <p>Animaciones con css nativo y keyframes.</p>
 
-                <img class="imagen-unidad" src="resources/unidad3.jpeg" alt="Imagen resumen del tema 3">
+                <img class="imagen-unidad" src="resources/unidad3.webp" alt="Imagen resumen del tema 3">
+
+
+                <div class="pista" aria-hidden="true">
+                    <div class="personaje">
+                        <p class="bocadillo b1">¡Hola! Bienvenid@ al tema 3</p>
+                        <p class="bocadillo b2">Aquí aprenderás animaciones con CSS</p>
+                        <p class="bocadillo b3">¿Sabías que estoy hecha solo con keyframes?</p>
+                        <p class="bocadillo b4">Pulsa en los conceptos clave para saber más</p>
+                        <p class="bocadillo b5">No me mires así, no soy una IA, solo repito en bucle.</p>
+                        <div class="sprite correr"></div>
+                        <div class="sprite girar"></div>
+                        <div class="sprite idle"></div>
+                        <div class="sprite levantar"></div>
+                        <div class="sprite hablar"></div>
+                    </div>
+                </div>
 
                 <h2>Competencias</h2>
                 <ul class="competencias">
-                    <li>Manejar las etiquetas de HTML y CSS básicas.</li>
-                    <li>Control de los atributos Grid y Flex.</li>
-                    <li>Conocimiento sobre el framework Bootstrap.</li>
-                    <li>Instalación y control de Sass (preprocesador CSS).</li>
+                    <li>Crear transiciones con la propiedad transition.</li>
+                    <li>Diseñar animaciones con @keyframes y animation.</li>
+                    <li>Controlar el tiempo con duración, retraso y repeticiones.</li>
+                    <li>Animar sprites con steps() y background-position.</li>
+                    <li>Aplicar transformaciones: translate, scale y rotate.</li>
                 </ul>
             </section>
 
@@ -53,18 +71,23 @@
                     </ul>
                 </a>
 
-                <a class="boton-tema" href="#"><span class="icono">📒</span> Cuaderno de apuntes</a>
+                <a class="boton-tema" href="/pdf/Luna_Gavela_Tomas_H3_1.pdf"><span class="icono">📒</span> Cuaderno de apuntes</a>
                 <a class="boton-tema" href="#"><span class="icono">📄</span> Ejercicios</a>
                 <a class="boton-tema" href="#"><span class="icono">📁</span> Recursos</a>
+
+                <video class="video-lateral" src="resources/video_ciudad.mp4"
+                autoplay muted loop playsinline
+                poster="resources/video-tema3.jpg"
+                aria-hidden="true">
+                </video>
             </aside>
 
             <section class="conceptos">
                 <h3>Conceptos clave</h3>
                 <div class="conceptos-grid">
-                    <a class="boton-tema" href="https://web.dev/learn/css/flexbox?hl=es"><span class="icono">↔️</span> Flexbox</a>
-                    <a class="boton-tema" href="https://developer.mozilla.org/es/docs/Web/CSS/CSS_Grid_Layout/Conceptos_B%C3%A1sicos_del_Posicionamiento_con_Rejillas"><span class="icono">▦</span> Grid</a>
-                    <a class="boton-tema" href="https://getbootstrap.com/docs/5.3/getting-started/introduction/"><i class="devicon-bootstrap-plain colored icono"></i> Bootstrap</a>
-                    <a class="boton-tema" href="https://sass-lang.com/guide"><i class="devicon-sass-original colored icono"></i> Sass</a>
+                    <a class="boton-tema" href="https://lenguajecss.com/animaciones/?classId=c69e8f66-4b41-42af-a411-b7788c4b36c5"><span class="icono">🎬</span> Animaciones CSS</a>
+                    <a class="boton-tema" href="https://lenguajecss.com/css/transformaciones/transform/?classId=c69e8f66-4b41-42af-a411-b7788c4b36c5"><span class="icono">⤢</span> Transformaciones css</a>
+                    <a class="boton-tema" href="https://asimov.cloud/blog/programaci%C3%B3n-6/im%C3%A1genes-responsivas-con-css-conceptos-t%C3%A9cnicas-y-ejemplos-pr%C3%A1cticos-613?classId=c69e8f66-4b41-42af-a411-b7788c4b36c5"><span class="icono">📱</span>Imágenes responsivas</a>
                 </div>
             </section>
         </div>
